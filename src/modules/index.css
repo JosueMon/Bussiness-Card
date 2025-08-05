@@ -1,0 +1,107 @@
+main{
+    font-family: 'Inter', sans-serif;
+    padding: 0;
+    margin: 0;
+    position: relative;
+}
+svg {
+    padding: 0;
+    height: 35px;
+    fill: #918E9B;
+}
+.profile {
+    width: 100%;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+h1 {
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0;
+    padding-top: .8rem;
+}
+h2 {
+    color: #F3BF99;
+    font-size: .9rem;
+    font-weight: 400;
+    font-style: regular;
+    margin: .4rem 0;
+    
+}
+h3 {
+    margin: 20px 0 0 0;
+    font-weight: 700;
+    font-style: bold;
+    color: #F5F5F5;
+    line-height: 150%;
+    font-size: 1rem;
+    text-align: left;
+}
+
+div > p {
+    font-size: 12px;
+    font-style: normal;
+    color: #DCDCDC;
+    font-weight: 400;
+    line-height: 1.5;
+    padding: 0;
+    margin: .4rem 0;
+    text-align: left;
+}
+footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 64px;
+    background-color: #161619;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+footer > span {
+    margin: 0 8px;
+}
+.info-p{
+    font-size: 10.24px;
+    color: #F5F5F5;
+    font-weight: 400;
+    line-height: 1.5;
+    padding: 0;
+    margin: .4rem 0;
+}
+.email-btn {
+    background-color:white ;
+    color: #374151;
+}
+.lnkdn-btn {
+    background-color: #5093E2;
+    color: white;
+}
+.info-details {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.lnkdn-btn svg {
+    fill: white;
+}
+.email-btn svg {
+    fill: #374151;
+}
+button {
+    width: 45%;
+    height: 34px;
+    margin: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+button > svg {
+    margin-right: 8px;
+    width: 16px;
+    
+}
